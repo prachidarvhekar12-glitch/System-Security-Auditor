@@ -1,5 +1,3 @@
-# System-Security-Auditor
-Hello
 # 🔐 System Security Auditor
 
 > A Cybersecurity Project developed as part of the Cybersecurity Training Program at UNISOFT TECHNOLOGIES, Nagpur.
